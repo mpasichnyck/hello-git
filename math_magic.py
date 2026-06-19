@@ -1,2 +1,2 @@
-print("2+2=", end="")
-print(2+2)
+print("4+4=", end="")
+print(4+4)
